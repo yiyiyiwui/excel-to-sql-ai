@@ -99,7 +99,7 @@ pip install pyodbc             # 用 SQL Server
 ### 3. 启动
 
 ```bash
-python excel_to_mysql.py
+python excel_to_sql_ai.py
 ```
 
 > 缺依赖会弹窗问要不要自动 `pip install`，懒人友好。
@@ -212,12 +212,12 @@ pip install pyinstaller
 
 最简版（带控制台调试）：
 ```bash
-pyinstaller --onefile --name "Excel导入工具" excel_to_mysql.py
+pyinstaller --onefile --name "Excel导入工具" excel_to_sql_ai.py
 ```
 
 发布版（隐藏控制台）：
 ```bash
-pyinstaller --onefile --noconsole --name "Excel导入工具" excel_to_mysql.py
+pyinstaller --onefile --noconsole --name "Excel导入工具" excel_to_sql_ai.py
 ```
 
 完整版（带图标 + 隐藏控制台）：
@@ -227,7 +227,7 @@ pyinstaller --onefile --noconsole ^
     --icon=app.ico ^
     --collect-all sqlalchemy ^
     --collect-all openpyxl ^
-    excel_to_mysql.py
+    excel_to_sql_ai.py
 ```
 
 打包好的 `.exe` 在 `dist/` 目录，**单文件可直接发**给同事，对方电脑不需要装 Python。
@@ -243,7 +243,7 @@ pip install pyinstaller upx-ucl
 pyinstaller --onefile --noconsole ^
     --name "Excel导入工具" ^
     --upx-dir=C:\path\to\upx ^
-    excel_to_mysql.py
+    excel_to_sql_ai.py
 ```
 
 ### 常见坑
@@ -273,7 +273,7 @@ pyinstaller --onefile --noconsole ^
 
 ```
 excel导入数据库/
-├── excel_to_mysql.py     # 主程序（单文件）
+├── excel_to_sql_ai.py     # 主程序（单文件）
 ├── README.md             # 本文档
 ├── 2024年销售明细.xlsx    # 测试数据：4 个 Sheet 的销售数据
 └── 产品客户主数据.xlsx    # 测试数据：3 个 Sheet 的主数据表
